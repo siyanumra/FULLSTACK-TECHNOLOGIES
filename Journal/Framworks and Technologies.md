@@ -13,8 +13,6 @@ tags: [nodejs, express, angular, react, mongodb, installation]
 
 In this session, I was instructed to study the frameworks and technologies used in Full Stack Development, specifically Node.js, Express, Angular, React and MongoDB. I was also asked to install these technologies and become familiar with their purpose and basic usage.
 
-
-
 ### 1. Node.js
 
 Node.js is a JavaScript runtime environment that allows JavaScript code to run outside a web browser. It is commonly used to build server-side applications and backend services. I learned that Node.js provides the environment in which JavaScript-based backend programs can execute.
@@ -58,8 +56,8 @@ The installation and initial exploration were intended to prepare the developmen
 Setting up multiple development technologies requires attention to their installation steps, system requirements and environment configuration. 
 
 
-**Actual issue faced:**
-**How I solved it:** 
+**Actual issue faced:**Confused with installing actual Installation files and i didn't know what are the packages and extensions to install.
+**How I solved it:** Explored in Browser and got informations about install packages for perticular framework
 
 
 
@@ -72,12 +70,6 @@ Setting up multiple development technologies requires attention to their install
 - What is the difference between a library, such as React, and a framework, such as Angular or Express?
 - What is the purpose of package managers, and how are dependencies managed in a project?
 - What is the usual workflow for creating and running a complete application using these technologies?
-
-## 5. Link
-
-- **GitHub repository / commit:**
-- **Installation or practical evidence:** 
-- **Project or live page:** 
 
 ## Reflection
 
