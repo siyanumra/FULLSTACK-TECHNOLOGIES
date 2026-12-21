@@ -44,9 +44,7 @@ The main outcome was an introductory understanding of the Full Stack Development
 One challenge during this introductory study was understanding how the different parts of Full Stack Development fit together. Frontend, backend and database technologies perform different tasks, so it was important to understand their individual responsibilities before considering the complete application.
 
 I approached this by studying each layer separately and then considering how they communicate as part of one application. This helped me develop a clearer overall understanding of the development process.
-
-**Actual technical issue (if any):** 
-**How I solved it:** 
+ 
 
 ## 4. Questions I still have
 
@@ -55,11 +53,6 @@ I approached this by studying each layer separately and then considering how the
 - What is the difference between a programming language, a library, a framework and a development tool?
 - Which tools are commonly used to develop, test and debug a Full Stack application?
 - How are frontend and backend applications connected in a real-world project?
-
-## 5. Link
-
-- **GitHub repository / commit:** 
-- **Project or practical evidence:** 
 
 ## Reflection
 
