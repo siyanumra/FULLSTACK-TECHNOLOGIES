@@ -14,6 +14,11 @@ Welcome to my Full Stack Development learning journal. Here I document my learni
 
 [Read Journal Entry – Day 2](./Exp%202.md)
 
+### Day 3 – JavaScript Experiment: Student Record Explorer
+**Date:** 21 December 2026
+
+[Read Journal Entry – Day 3](./Exp3.md)
+
 ---
 
 *More entries will be added as I progress through the course.*
